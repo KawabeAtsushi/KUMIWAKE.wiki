@@ -11,3 +11,5 @@ IntelliJ IDEAを使用すると、JavaファイルをKotlinに変換できます
 Java ファイルを Kotlin ファイルに変換を選択します。
 
 作成されたKotlinファイルは、元のJavaファイルの代わりに表示されます。
+
+# Viewの取得
