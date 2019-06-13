@@ -23,7 +23,7 @@
 
 <font color="Red">Ctrl</font> + <font color="Red">Y</font>
 
-おすすめのキー設定：Control + D。D は Delete の頭文字
+おすすめのキー設定：Ctrl + D。D は Delete の頭文字
 
 ## Rename
 **リネーム**
@@ -48,6 +48,8 @@
 **使っていないインポートを消す**
 
 <font color="Red">Ctrl</font> + <font color="Red">Alt</font> + <font color="Red">O</font>
+
+パッケージ単位で実行可能
 
 ## Inspect Code
 **使っていないresourceの判定**
