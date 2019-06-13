@@ -14,6 +14,7 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 
 <br />
 # Viewの取得
+
 ```XML:title
 
 <?xml version="1.0" encoding="utf-8"?>
