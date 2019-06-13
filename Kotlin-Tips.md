@@ -16,6 +16,8 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 
 # Viewの取得
 
+Kotlinでは直接idからviewをとれる。
+
 ```xml:aaaaa
 
 <?xml version="1.0" encoding="utf-8"?>
@@ -36,4 +38,19 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 </android.support.constraint.ConstraintLayout>
 
 ```
+
+### Javaでは
+
+```java
+
+TextView text = (TextView)findViewById(R.id.feed);
+text.setext("hogehoge");
+
+```
+
+### Kotlinでは
+
+```feed.text = "hogehoge"```
+
+
 
