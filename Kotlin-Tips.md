@@ -12,8 +12,9 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 
 作成されたKotlinファイルは、元のJavaファイルの代わりに表示されます。
 
+<br />
 # Viewの取得
-'''xml:title
+```xml:title
 <?xml version="1.0" encoding="utf-8"?>
 <android.support.constraint.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -30,5 +31,5 @@ Java ファイルを Kotlin ファイルに変換を選択します。
     </TextView>
 
 </android.support.constraint.ConstraintLayout>
-'''
+```
 
