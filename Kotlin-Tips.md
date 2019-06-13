@@ -13,6 +13,7 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 作成されたKotlinファイルは、元のJavaファイルの代わりに表示されます。
 
 <br />
+
 # Viewの取得
 
 ```XML:title
