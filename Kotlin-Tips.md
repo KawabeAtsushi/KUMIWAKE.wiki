@@ -14,7 +14,8 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 
 <br />
 # Viewの取得
-```XML
+```
+XML
 <?xml version="1.0" encoding="utf-8"?>
 <android.support.constraint.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
