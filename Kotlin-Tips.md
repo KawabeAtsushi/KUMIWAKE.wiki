@@ -16,7 +16,7 @@ Java ファイルを Kotlin ファイルに変換を選択します。
 
 # Viewの取得
 
-Kotlinでは直接idからviewをとれる。
+Kotlinではidから直接viewをとれる。
 
 ```xml:aaaaa
 
