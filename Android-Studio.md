@@ -25,6 +25,17 @@
 
 おすすめのキー設定：Ctrl + D。D は Delete の頭文字
 
+## Extend Selection, Shrink Selection
+**選択範囲を拡大**
+
+<font color="Red">Ctrl</font> + <font color="Red">W</font>
+
+**選択範囲を縮小**
+
+<font color="Red">Ctrl</font> + Shift + <font color="Red">W</font>
+
+行選択などに使える
+
 ## Rename
 **リネーム**
 
