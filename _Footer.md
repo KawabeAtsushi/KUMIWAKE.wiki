@@ -1,0 +1,1 @@
+https://github.com/KawabeAtsushi/KUMIWAKE/wiki/Android-Studio
