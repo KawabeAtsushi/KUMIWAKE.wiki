@@ -10,7 +10,7 @@
 ### Retrofit（別アプリ？）
 [Retrofit2使い方](https://qiita.com/SYABU555/items/3b280a8e81d2cc897383)
 ### 拡張関数
-### できる限りConstraintlayoutに置き換える
+### できる限りConstraintlayoutに置き換える　→　Done
 [XMLで始めるConstraintLayout](https://qiita.com/nakker1218/items/0faa8c1ab504cc4cedea)
 
 [ConstraintLayout レイアウト逆引きまとめ](https://qiita.com/tktktks10/items/62d85dabac4bdb8c1f94)
