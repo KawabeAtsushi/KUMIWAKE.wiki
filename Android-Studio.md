@@ -1,4 +1,4 @@
-# 便利な機能
+# ショートカット
 ## Search Everywhere
 **クラス、ファイルなどを全体から検索**
 
@@ -61,11 +61,3 @@
 <font color="Red">Ctrl</font> + <font color="Red">Alt</font> + <font color="Red">O</font>
 
 パッケージ単位で実行可能
-
-## Inspect Code
-**使っていないresourceの判定**
-
-Analyze → Inspect Code
-
-# Animation
-https://qiita.com/glayash/items/1822a852ebaa7d26a53e
